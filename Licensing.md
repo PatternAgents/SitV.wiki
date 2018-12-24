@@ -37,7 +37,7 @@ Anyone wishing to produce PCB Panels, Kits, Partially-Assembled and Fully-Assemb
 # Firmware
 The "Spoken Into The Void" (SIV) firmware bundle comprises all the source code contained in the GitHub repositories at the following URLs, and any clones or copies of those repositories:
 
-https://github.com/PatternAgents/TheVoid/ (repository for released versions, as well as developmental versions)
+https://github.com/PatternAgents/SitV/ (repository for released versions, as well as developmental versions)
 
 Most of the individual source code files in the repository have MIT license headers, and the copyright holders for them are shown in that header. A few files lack such headers, in which case, the files are copyright Tom Moxon/PatternAgents, LLC 2017, 2018 and should be considered to have an MIT license attached to them.
 
